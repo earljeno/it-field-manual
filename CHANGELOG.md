@@ -7,6 +7,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) conventi
 ## [Unreleased]
 
 ### Added
+- Phase 3 initial documentation (both `research-based`, awaiting lab verification):
+  - `docs/networking/guides/wireshark-introduction.md` covering Windows/Linux installation, Npcap/non-root capture setup, capture vs. display filters, `tshark`, and troubleshooting.
+  - `docs/cybersecurity/guides/wifite2-setup-and-usage.md` covering authorized lab setup, dependencies, installation, flags, troubleshooting, and adapter recovery.
 - Phase 1 repository foundation:
   - `README.md` with repository overview, organization, and navigation instructions.
   - `INDEX.md` central documentation catalog with category sections and status legend.

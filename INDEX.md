@@ -31,7 +31,8 @@ Central catalog of all documentation in **IT Field Manual**, organized by techni
 
 ## Networking
 
-_No documents yet._
+### Guides
+- [Wireshark Introduction and Packet Analysis](docs/networking/guides/wireshark-introduction.md) — `research-based` | Windows, Linux | Wireshark 5.0.1
 
 ## Linux
 
@@ -43,7 +44,8 @@ _No documents yet._
 
 ## Cybersecurity
 
-_No documents yet._
+### Guides
+- [Wifite2 Setup and Usage](docs/cybersecurity/guides/wifite2-setup-and-usage.md) — `research-based` | Linux | Authorized lab auditing with Wifite2 (3.0.0+ on Kali)
 
 ## Infrastructure
 
