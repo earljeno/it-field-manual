@@ -1,0 +1,31 @@
+# Secrets & credentials — never commit even in a private repository
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.kdbx
+id_rsa*
+id_ed25519*
+*secret*
+*credentials*
+
+# Packet captures & potentially sensitive network dumps
+*.pcap
+*.pcapng
+*.cap
+*.etl
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
